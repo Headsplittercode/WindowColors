@@ -1,0 +1,27 @@
+name: Suggest a feature
+description: Tell us what would make your workspace easier to manage.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Use example project names and remove private information from screenshots.
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to do?
+      description: Describe your current workflow and where it gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you like Window Colors to do?
+      description: A specific example helps us understand how the change would work.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What have you tried so far?
+      description: Share a workaround or another approach if you have one.
