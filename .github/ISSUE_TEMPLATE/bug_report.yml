@@ -1,0 +1,46 @@
+name: Report a bug
+description: Describe a problem with Window Colors on your PC.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue will be public. Remove personal details, file paths, window titles and account information from any examples or screenshots. Please keep security-sensitive details out of public issues.
+  - type: input
+    id: version
+    attributes:
+      label: Window Colors version and build
+      description: Look in the lower-left corner of the main window. If the app will not open, enter the package filename.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows version and affected app
+      description: For layout issues, include monitor resolutions and scaling percentages if known.
+      placeholder: "Windows 11, two editor windows, 2560 × 1440 at 125%"
+  - type: dropdown
+    id: package
+    attributes:
+      label: Which package are you using?
+      options:
+        - MSI installer
+        - Portable ZIP
+        - Unsure
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      placeholder: |
+        1. Open two windows of the same app.
+        2. Assign each window to a different project.
+        3. Restore a saved workspace.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What happened, and what did you expect?
+      description: Mention how often this happens and whether you found a workaround.
+    validations:
+      required: true
